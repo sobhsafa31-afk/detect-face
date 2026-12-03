@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+.Python
+.venv/
+venv/
+env/
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+
+# Local databases and biometric data
+*.db
+*.sqlite
+*.sqlite3
+*.db-*
+*.bin
+*.npy
+*.npz
+*.pkl
+*.pickle
+
+# Captured images, videos, and generated reports
+*.jpg
+*.jpeg
+*.png
+*.webp
+*.mp4
+*.avi
+attendance_*.csv
+
+# Downloaded model/cache files
+.models/
+.cache/
